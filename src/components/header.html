@@ -1,0 +1,38 @@
+<!-- Header và navbar dùng chung: sửa tại đây, mọi trang tự cập nhật. -->
+  <!-- Thanh điều hướng dùng chung cho toàn bộ website. -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Điều hướng chính">
+      <a class="brand" href="{{root}}index.html" aria-label="Sắc Hoa Tử Thần — về Trang chủ">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M32 4c7 9 7 19 0 28C25 23 25 13 32 4Z"/>
+          <path d="M60 32c-9 7-19 7-28 0 9-7 19-7 28 0Z"/>
+          <path d="M32 60c-7-9-7-19 0-28 7 9 7 19 0 28Z"/>
+          <path d="M4 32c9-7 19-7 28 0-9 7-19 7-28 0Z"/>
+        </svg>
+        <span class="brand-name">SẮC HOA<br>TỬ THẦN</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Mở menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="primary-menu">
+        <a class="nav-link" href="{{root}}index.html">Trang chủ</a>
+        <div class="nav-dropdown">
+          <button class="nav-link nav-dropdown-button" type="button" aria-expanded="false" aria-haspopup="true">
+            Các loài hoa
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <!-- Danh sách loài trong dropdown được tạo từ dữ liệu local. -->
+          <div class="species-dropdown" role="menu" aria-label="Danh sách các loài hoa"></div>
+        </div>
+        <a class="nav-link" href="{{root}}src/pages/toxicity.html">Độc tính</a>
+        <a class="nav-link" href="#" data-page="culture">Văn hóa</a>
+        <a class="nav-link" href="{{root}}src/pages/medical-care.html">Xử lý y tế</a>
+        <button class="search-button" type="button" aria-label="Tìm kiếm">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+

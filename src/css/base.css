@@ -14,3 +14,7 @@ button { font: inherit; }
   outline: 3px solid var(--gold-300);
   outline-offset: 3px;
 }
+
+/* Giữ sẵn chiều cao header/footer dùng chung trước khi nạp xong, tránh giật trang. */
+[data-include="header"] { min-height: 76px; background: #10251c; }
+[data-include="footer"] { min-height: 260px; background: #10251c; }

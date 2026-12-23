@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <!-- Trang Xử lý y tế: các bước sơ cứu khi nghi ngờ ngộ độc hoa. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sắc Hoa Tử Thần — cách xử lý khi nghi ngờ ngộ độc hoa: gọi cấp cứu 115, việc nên làm, việc tuyệt đối tránh và thông tin cần cung cấp cho nhân viên y tế.">
+  <title>Xử lý y tế — Sắc Hoa Tử Thần</title>
+  <!-- Tải trước font chính để trang không giật khi hiện. -->
+  <link rel="preload" href="../assets/fonts/noto-serif-display-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/noto-serif-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/noto-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/noto-sans-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="../../public/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/footer.css">
+  <link rel="stylesheet" href="../css/medical-care.css">
+</head>
+<body>
+  <!-- Header/navbar dùng chung được nạp từ src/components/header.html. -->
+  <div data-include="header"></div>
+
+  <main class="medical-page">
+    <!-- Phần mở đầu của trang Xử lý y tế, có nút quay lại và nút gọi cấp cứu. -->
+    <section class="medical-hero">
+      <button class="back-button" type="button"><span aria-hidden="true">←</span> Quay lại</button>
+      <p class="medical-kicker">Sơ cứu ngộ độc hoa</p>
+      <h1>Xử lý y tế</h1>
+      <p class="medical-intro">Khi nghi ngờ ai đó ăn phải, ngậm hoặc tiếp xúc với hoa độc, thời gian là yếu tố quyết định. Hãy làm đúng các bước dưới đây và liên hệ cơ sở y tế ngay, kể cả khi chưa có triệu chứng.</p>
+      <a class="emergency-call" href="tel:115">Gọi cấp cứu 115 ngay</a>
+    </section>
+
+    <!-- Bốn bước xử lý đầu tiên. -->
+    <section class="medical-steps" aria-label="Các bước xử lý đầu tiên">
+      <article class="step-card">
+        <span class="step-number">1</span>
+        <h2>Ngừng tiếp xúc</h2>
+        <p>Đưa người bị nạn ra khỏi khu vực có cây, lấy phần hoa/lá còn trong miệng ra nếu nhìn thấy rõ. Không đưa tay vào sâu trong miệng trẻ nhỏ.</p>
+      </article>
+      <article class="step-card">
+        <span class="step-number">2</span>
+        <h2>Gọi cấp cứu 115</h2>
+        <p>Gọi ngay và làm theo hướng dẫn của nhân viên y tế. Nếu người bị nạn bất tỉnh, khó thở hoặc co giật, gọi cấp cứu trước mọi việc khác.</p>
+      </article>
+      <article class="step-card">
+        <span class="step-number">3</span>
+        <h2>Giữ mẫu cây</h2>
+        <p>Chụp ảnh rõ hoa, lá, quả và toàn cây; giữ lại phần cây còn thừa trong túi sạch để nhân viên y tế nhận diện loài.</p>
+      </article>
+      <article class="step-card">
+        <span class="step-number">4</span>
+        <h2>Theo dõi triệu chứng</h2>
+        <p>Ghi lại thời gian tiếp xúc và các biểu hiện: buồn nôn, đau bụng, chóng mặt, tim đập nhanh/chậm, lú lẫn. Đưa người bị nạn đến cơ sở y tế gần nhất.</p>
+      </article>
+    </section>
+
+    <!-- Việc nên làm và việc tuyệt đối tránh. -->
+    <section class="medical-columns">
+      <article class="medical-panel do-panel">
+        <h2>Nên làm</h2>
+        <ul>
+          <li>Súc miệng bằng nước sạch nếu người bị nạn tỉnh táo và nuốt được.</li>
+          <li>Rửa da tiếp xúc nhựa cây bằng nước và xà phòng; rửa mắt bằng nước sạch 15 phút nếu nhựa bắn vào mắt.</li>
+          <li>Để người bị nạn nằm nghiêng nếu buồn nôn hoặc lơ mơ nhưng còn thở.</li>
+          <li>Mang theo ảnh/mẫu cây và danh sách thuốc người bị nạn đang dùng.</li>
+        </ul>
+      </article>
+      <article class="medical-panel dont-panel">
+        <h2>Tuyệt đối tránh</h2>
+        <ul>
+          <li>Không tự gây nôn, không móc họng.</li>
+          <li>Không cho uống sữa, nước muối, than hoạt tính hay thuốc giải độc tự chế khi chưa có chỉ định y tế.</li>
+          <li>Không chờ triệu chứng nặng mới đi viện — độc tố tim và thần kinh có thể diễn tiến nhanh.</li>
+          <li>Không để trẻ nhỏ và thú cưng tiếp tục ở gần cây gây ngộ độc.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Thông tin cần cung cấp và dấu hiệu nguy hiểm. -->
+    <section class="medical-columns">
+      <article class="medical-panel">
+        <h2>Thông tin cần nói với nhân viên y tế</h2>
+        <ul>
+          <li>Loài hoa (kèm ảnh/mẫu cây) và bộ phận đã ăn/chạm: hoa, lá, hạt, quả hay nhựa.</li>
+          <li>Thời gian tiếp xúc và lượng ước tính.</li>
+          <li>Tuổi, cân nặng, bệnh nền và thuốc đang dùng của người bị nạn.</li>
+          <li>Triệu chứng hiện tại và thời điểm bắt đầu xuất hiện.</li>
+        </ul>
+      </article>
+      <article class="medical-panel danger-panel">
+        <h2>Dấu hiệu nguy hiểm — đi cấp cứu ngay</h2>
+        <ul>
+          <li>Khó thở, thở yếu hoặc ngừng thở.</li>
+          <li>Co giật, lú lẫn, ảo giác, bất tỉnh.</li>
+          <li>Tim đập rất nhanh, rất chậm hoặc không đều; đau ngực.</li>
+          <li>Nôn nhiều, tiêu chảy nặng, dấu hiệu mất nước.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Tra nhanh mức độc từng loài ở trang Độc tính. -->
+    <section class="medical-lookup">
+      <h2>Tra nhanh loài hoa liên quan</h2>
+      <p>Xem mức độ độc, độc tố chính và triệu chứng điển hình của từng loài để cung cấp cho nhân viên y tế.</p>
+      <div class="lookup-links">
+        <a href="toxicity.html#lily-of-the-valley">Hoa Linh Lan</a>
+        <a href="toxicity.html#angel-trumpet">Hoa Loa Kèn Thiên Thần</a>
+        <a href="toxicity.html#hydrangea">Hoa Cẩm Tú Cầu</a>
+        <a href="toxicity.html#wisteria">Hoa Tử Đằng</a>
+      </div>
+      <p class="medical-disclaimer">Nội dung trên trang chỉ mang tính tham khảo sơ cứu ban đầu, không thay thế chẩn đoán và điều trị của nhân viên y tế.</p>
+    </section>
+  </main>
+
+  <!-- Footer dùng chung được nạp từ src/components/footer.html. -->
+  <div data-include="footer"></div>
+
+  <script src="../js/navbar.js" defer></script>
+</body>
+</html>

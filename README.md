@@ -16,7 +16,7 @@ Các quy tắc chính của dự án được ghi trong `context.md`, gồm:
 - Tên folder và tên file dùng tiếng Anh; comment trong code dùng tiếng Việt.
 - Mỗi lần tạo mới hoặc sửa chữa dự án đều phải cập nhật cả `README.md` và `project-log.md` ngay trong lần tạo/sửa đó.
 
-Trạng thái hiện tại: đã tạo `index.html` Trang chủ và `src/pages/species-detail.html` trang chi tiết loài hoa; nút "Tìm hiểu thêm" và dropdown "Các loài hoa" đã load trang loài tương ứng trên cùng tab, trang chi tiết có nút Quay lại. Trang Độc tính đã được tạo; các trang Văn hóa, Xử lý y tế và Tìm kiếm chưa được tạo.
+Trạng thái hiện tại: đã tạo `index.html` Trang chủ và `src/pages/species-detail.html` trang chi tiết loài hoa; nút "Tìm hiểu thêm" và dropdown "Các loài hoa" đã load trang loài tương ứng trên cùng tab, trang chi tiết có nút Quay lại. Trang Độc tính và Xử lý y tế đã được tạo; các trang Văn hóa và Tìm kiếm chưa được tạo.
 
 ## 2. Cấu trúc dự án
 
@@ -35,6 +35,9 @@ Cấu trúc hiện tại:
 │   ├── Home page.webp
 │   └── Lily of the valley page.webp
 └── src/
+    ├── components/
+    │   ├── header.html
+    │   └── footer.html
     ├── assets/
     │   ├── fonts/
     │   │   ├── noto-sans-regular.woff2
@@ -63,7 +66,8 @@ Cấu trúc hiện tại:
     │   └── species-detail.json
     ├── pages/
     │   ├── species-detail.html
-    │   └── toxicity.html
+    │   ├── toxicity.html
+    │   └── medical-care.html
     ├── js/
     │   ├── home.js
     │   ├── navbar.js
@@ -76,6 +80,7 @@ Cấu trúc hiện tại:
         ├── species-card.css
         ├── species-detail.css
         ├── toxicity.css
+        ├── medical-care.css
         └── tokens.css
 ```
 
@@ -123,6 +128,8 @@ Mỗi tiêu đề dưới đây tương ứng với một mục chi tiết trong
 - 2026-12-23 — Nút Quay lại load lại trang đích trên mọi trang
 - 2026-12-23 — Nút Quay lại viền vàng dạng viên thuốc
 - 2026-12-23 — Sửa Quay lại không load lại trên một số trang
+- 2026-12-23 — Tạo trang Xử lý y tế
+- 2026-12-23 — Header/navbar và footer dùng chung một chỗ
 
 Quy tắc cập nhật: mỗi lần tạo mới hoặc sửa chữa dự án đều phải cập nhật cả `README.md` và `project-log.md` ngay trong lần tạo/sửa đó, không để dồn sang lần sau. Trong `README.md` thêm tiêu đề của lần tạo/sửa vào mục 3 và cập nhật các mục bị ảnh hưởng; trong `project-log.md` ghi chi tiết đã làm gì, file/thư mục nào thay đổi và kết quả kiểm tra.
 
@@ -210,3 +217,5 @@ Lưu ý:
 - Chỉ chạy lệnh tại thư mục gốc của dự án, nơi có file `index.html`.
 - Không mở trực tiếp file HTML bằng đường dẫn `file://`, vì trình duyệt có thể chặn việc đọc `species.json` và làm dropdown/thẻ loài hoa không hiển thị.
 - Website không dùng source trên mạng hoặc CDN bên ngoài; hình ảnh, font, icon và thư viện đều phải nằm trong thư mục dự án theo quy tắc trong `context.md`.
+
+Header/navbar và footer là của chung trong `src/components/header.html` và `src/components/footer.html`: muốn sửa chỉ sửa một file, mọi trang tự nạp bản mới qua `src/js/navbar.js`. Các trang chỉ chứa chỗ gọi `<div data-include="header"></div>` và `<div data-include="footer"></div>`.

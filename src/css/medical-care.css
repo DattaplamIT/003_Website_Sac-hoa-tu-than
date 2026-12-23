@@ -1,0 +1,64 @@
+/* Trang Xử lý y tế: sơ cứu ngộ độc hoa. */
+.medical-page { background: var(--cream-100); }
+.medical-hero {
+  padding: clamp(28px, 4vw, 56px) clamp(20px, 6vw, 88px) 44px;
+  background: linear-gradient(160deg, #3d0f18, #5d1420 55%, #173527 130%);
+  color: var(--cream-100);
+}
+.back-button {
+  display: inline-flex; gap: 8px; align-items: center;
+  padding: 10px 22px; border: 1.5px solid var(--gold-400); border-radius: 999px;
+  box-shadow: inset 0 0 0 3px #4a1220, inset 0 0 0 4px rgba(201,162,75,.55);
+  background: transparent; color: var(--cream-100); font: inherit; font-size: 17px; cursor: pointer;
+}
+.medical-kicker { margin: 26px 0 6px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold-400); font-size: 13px; font-weight: 600; }
+.medical-hero h1 { margin: 0; font-family: "Noto Serif Display", Georgia, serif; font-size: clamp(40px, 5vw, 64px); line-height: 1.05; }
+.medical-intro { max-width: 720px; margin: 16px 0 26px; line-height: 1.65; color: rgba(246,238,220,.9); }
+.emergency-call {
+  display: inline-block; padding: 14px 30px; border-radius: 999px;
+  background: #fff3e2; color: #7c1d2e; font-size: 18px; font-weight: 800; text-decoration: none;
+}
+
+.medical-steps {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px;
+  max-width: 1180px; margin: 0 auto; padding: clamp(28px, 4vw, 48px) clamp(20px, 5vw, 64px) 8px;
+}
+.step-card { padding: 24px 22px; border-radius: 22px; background: #fffaf0; box-shadow: 0 12px 30px rgba(23,37,31,.10); }
+.step-number {
+  display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
+  background: #7c1d2e; color: #fff3e2; font-family: "Noto Serif", Georgia, serif; font-size: 22px; font-weight: 700;
+}
+.step-card h2 { margin: 16px 0 8px; font-family: "Noto Serif", Georgia, serif; font-size: 23px; color: #17251f; }
+.step-card p { margin: 0; line-height: 1.6; color: #2c3a33; }
+
+.medical-columns {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 22px;
+  max-width: 1180px; margin: 0 auto; padding: 22px clamp(20px, 5vw, 64px) 0;
+}
+.medical-panel { padding: 26px 28px; border-radius: 22px; background: #fffaf0; box-shadow: 0 12px 30px rgba(23,37,31,.10); }
+.medical-panel h2 { margin: 0 0 14px; font-family: "Noto Serif", Georgia, serif; font-size: 25px; color: #17251f; }
+.medical-panel ul { margin: 0; padding-left: 20px; line-height: 1.65; color: #2c3a33; }
+.medical-panel li + li { margin-top: 8px; }
+.do-panel { border-top: 6px solid #4d7a52; }
+.dont-panel { border-top: 6px solid #a83a22; }
+.danger-panel { background: linear-gradient(140deg, #5d1420, #7c1d2e); color: #fff3e2; }
+.danger-panel h2, .danger-panel ul { color: #fff3e2; }
+
+.medical-lookup {
+  max-width: 1180px; margin: 22px auto 56px; padding: 30px clamp(20px, 5vw, 48px);
+  border-radius: 24px; background: linear-gradient(140deg, #10251c, #173527); color: var(--cream-100);
+  text-align: center;
+}
+.medical-lookup h2 { margin: 0 0 10px; font-family: "Noto Serif", Georgia, serif; font-size: 30px; }
+.medical-lookup p { max-width: 640px; margin: 0 auto 20px; line-height: 1.65; color: rgba(246,238,220,.88); }
+.lookup-links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.lookup-links a {
+  padding: 10px 20px; border: 1.5px solid var(--gold-400); border-radius: 999px;
+  color: var(--cream-100); font-weight: 700; text-decoration: none;
+}
+.medical-disclaimer { margin-top: 24px; font-size: 14px; color: rgba(246,238,220,.66) !important; }
+
+@media (max-width: 980px) { .medical-steps { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 680px) {
+  .medical-steps, .medical-columns { grid-template-columns: 1fr; }
+}
