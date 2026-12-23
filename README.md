@@ -61,27 +61,34 @@ Cấu trúc hiện tại:
     │           ├── hydrangea-card.webp
     │           ├── lily-of-the-valley-card.webp
     │           └── wisteria-card.webp
+    ├── components/
+    │   ├── header.html
+    │   └── footer.html
+    ├── css/
+    │   ├── base.css
+    │   ├── culture.css
+    │   ├── footer.css
+    │   ├── home.css
+    │   ├── medical-care.css
+    │   ├── navbar.css
+    │   ├── species-card.css
+    │   ├── species-detail.css
+    │   ├── tokens.css
+    │   └── toxicity.css
     ├── data/
     │   ├── species.json
-    │   └── species-detail.json
-    ├── pages/
-    │   ├── species-detail.html
-    │   ├── toxicity.html
-    │   └── medical-care.html
+    │   ├── species-detail.json
+    │   └── toxicity.json
     ├── js/
     │   ├── home.js
     │   ├── navbar.js
-    │   └── species-detail.js
-    └── css/
-        ├── base.css
-        ├── footer.css
-        ├── home.css
-        ├── navbar.css
-        ├── species-card.css
-        ├── species-detail.css
-        ├── toxicity.css
-        ├── medical-care.css
-        └── tokens.css
+    │   ├── species-detail.js
+    │   └── toxicity.js
+    └── pages/
+        ├── culture.html
+        ├── medical-care.html
+        ├── species-detail.html
+        └── toxicity.html
 ```
 
 Ý nghĩa từng phần:
@@ -131,6 +138,7 @@ Mỗi tiêu đề dưới đây tương ứng với một mục chi tiết trong
 - 2026-12-23 — Tạo trang Xử lý y tế
 - 2026-12-23 — Header/navbar và footer dùng chung một chỗ
 - 2026-12-23 — Sửa header/footer không hiện do bộ nhớ đệm trình duyệt
+- 2026-12-23 — Tạo trang Văn hóa
 
 Quy tắc cập nhật: mỗi lần tạo mới hoặc sửa chữa dự án đều phải cập nhật cả `README.md` và `project-log.md` ngay trong lần tạo/sửa đó, không để dồn sang lần sau. Trong `README.md` thêm tiêu đề của lần tạo/sửa vào mục 3 và cập nhật các mục bị ảnh hưởng; trong `project-log.md` ghi chi tiết đã làm gì, file/thư mục nào thay đổi và kết quả kiểm tra.
 
