@@ -130,6 +130,7 @@ Mỗi tiêu đề dưới đây tương ứng với một mục chi tiết trong
 - 2026-12-23 — Sửa Quay lại không load lại trên một số trang
 - 2026-12-23 — Tạo trang Xử lý y tế
 - 2026-12-23 — Header/navbar và footer dùng chung một chỗ
+- 2026-12-23 — Sửa header/footer không hiện do bộ nhớ đệm trình duyệt
 
 Quy tắc cập nhật: mỗi lần tạo mới hoặc sửa chữa dự án đều phải cập nhật cả `README.md` và `project-log.md` ngay trong lần tạo/sửa đó, không để dồn sang lần sau. Trong `README.md` thêm tiêu đề của lần tạo/sửa vào mục 3 và cập nhật các mục bị ảnh hưởng; trong `project-log.md` ghi chi tiết đã làm gì, file/thư mục nào thay đổi và kết quả kiểm tra.
 
