@@ -6,18 +6,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Sắc Hoa Tử Thần — giới thiệu chi tiết loài hoa, nguồn gốc, đặc điểm sinh học, độc tính sơ lược và biểu tượng văn hóa.">
   <title>Hoa Linh Lan — Sắc Hoa Tử Thần</title>
-  <link rel="icon" href="public/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="src/styles/tokens.css">
-  <link rel="stylesheet" href="src/styles/base.css">
-  <link rel="stylesheet" href="src/components/navbar/navbar.css">
-  <link rel="stylesheet" href="src/components/footer/footer.css">
-  <link rel="stylesheet" href="src/pages/species-detail/species-detail.css">
+  <!-- Tải trước font và ảnh chính để trang không giật khi hiện. -->
+  <link rel="preload" href="../assets/fonts/noto-serif-display-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/noto-serif-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/noto-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/noto-sans-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/images/home/hero-lily-of-the-valley.webp" as="image" fetchpriority="high">
+  <link rel="icon" href="../../public/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/footer.css">
+  <link rel="stylesheet" href="../css/species-detail.css">
 </head>
 <body>
   <!-- Thanh điều hướng dùng chung cho toàn bộ website. -->
   <header class="site-header">
     <nav class="navbar" aria-label="Điều hướng chính">
-      <a class="brand" href="index.html" aria-label="Sắc Hoa Tử Thần — về Trang chủ">
+      <a class="brand" href="../../index.html" aria-label="Sắc Hoa Tử Thần — về Trang chủ">
         <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
           <path d="M32 4c7 9 7 19 0 28C25 23 25 13 32 4Z"/>
           <path d="M60 32c-9 7-19 7-28 0 9-7 19-7 28 0Z"/>
@@ -32,7 +38,7 @@
       </button>
 
       <div class="nav-menu" id="primary-menu">
-        <a class="nav-link" href="index.html">Trang chủ</a>
+        <a class="nav-link" href="../../index.html">Trang chủ</a>
         <div class="nav-dropdown">
           <button class="nav-link nav-dropdown-button" type="button" aria-expanded="false" aria-haspopup="true">
             Các loài hoa
@@ -41,7 +47,7 @@
           <!-- Danh sách loài trong dropdown được tạo từ dữ liệu local. -->
           <div class="species-dropdown" role="menu" aria-label="Danh sách các loài hoa"></div>
         </div>
-        <a class="nav-link" href="#" data-page="toxicity">Độc tính</a>
+        <a class="nav-link" href="toxicity.html">Độc tính</a>
         <a class="nav-link" href="#" data-page="culture">Văn hóa</a>
         <a class="nav-link" href="#" data-page="medical-care">Xử lý y tế</a>
         <button class="search-button" type="button" aria-label="Tìm kiếm">
@@ -85,7 +91,7 @@
           <p id="species-biology"></p>
         </article>
       </div>
-      <img class="intro-branch" src="src/assets/images/home/botanical-branch-cream.webp" alt="" aria-hidden="true">
+      <img class="intro-branch" src="../assets/images/home/botanical-branch-cream.webp" alt="" aria-hidden="true">
     </section>
 
     <!-- Độc tính chỉ nói sơ lược; chi tiết nằm ở tab Độc tính. -->
@@ -93,11 +99,11 @@
       <div class="detail-block-text">
         <h2><span class="block-icon" aria-hidden="true">⚗</span> Độc tính &amp; Y học</h2>
         <p id="species-toxicity"></p>
-        <a class="detail-button" href="#" data-page="toxicity">Tìm hiểu chi tiết <span aria-hidden="true">→</span></a>
+        <a class="detail-button" href="toxicity.html">Tìm hiểu chi tiết <span aria-hidden="true">→</span></a>
       </div>
       <div class="toxicity-media" aria-hidden="true">
-        <img src="src/assets/images/species-detail/anatomical-heart.webp" alt="">
-        <img class="block-branch" src="src/assets/images/home/botanical-branch-left.webp" alt="">
+        <img src="../assets/images/species-detail/anatomical-heart.webp" alt="">
+        <img class="block-branch" src="../assets/images/home/botanical-branch-left.webp" alt="">
       </div>
     </section>
 
@@ -134,8 +140,8 @@
     </div>
     <nav class="footer-links" aria-label="Liên kết nhanh">
       <h2>Liên kết nhanh</h2>
-      <a href="index.html">Trang chủ</a>
-      <a href="index.html#species">Các loài hoa</a>
+      <a href="../../index.html">Trang chủ</a>
+      <a href="../../index.html#species">Các loài hoa</a>
       <a href="#" data-page="culture">Văn hóa</a>
       <a href="#" data-page="medical-care">Xử lý y tế</a>
     </nav>
@@ -154,76 +160,7 @@
     <p class="copyright">© 2025 Sắc Hoa Tử Thần. &nbsp; Khám phá vẻ đẹp, hiểu rõ nguy cơ.</p>
   </footer>
 
-  <script>
-    // Đọc dữ liệu local: dropdown dùng species.json, nội dung loài dùng species-detail.json.
-    const speciesId = new URLSearchParams(location.search).get("species") || "lily-of-the-valley";
-    fetch("src/data/species.json")
-      .then((response) => response.json())
-      .then((species) => {
-        const dropdown = document.querySelector(".species-dropdown");
-        if (dropdown) {
-          dropdown.innerHTML = species.map((item) => `
-            <a href="species-detail.html?species=${item.id}" role="menuitem">
-              <img src="${item.image}" alt="">
-              <span>${item.name}</span>
-            </a>`).join("");
-        }
-      });
-    fetch("src/data/species-detail.json")
-      .then((response) => response.json())
-      .then((details) => {
-        const item = details.find((entry) => entry.id === speciesId) || details[0];
-        document.title = item.name + " — Sắc Hoa Tử Thần";
-        document.querySelector("#species-name").textContent = item.name;
-        document.querySelector("#species-latin").textContent = item.latinName;
-        document.querySelector("#species-tagline").textContent = item.tagline;
-        document.querySelector("#species-hero-image").src = item.heroImage;
-        document.querySelector("#species-intro-image").src = item.introImage;
-        document.querySelector("#species-classification").textContent = item.classification;
-        document.querySelector("#species-biology").textContent = item.biology;
-        document.querySelector("#species-toxicity").textContent = item.toxicityBrief;
-        document.querySelector("#species-culture").textContent = item.culture;
-        document.querySelector("#species-culture-image").src = item.cultureImage;
-        document.querySelector("#species-other-names").textContent = item.otherNames;
-      });
-
-    // Nút quay lại: trở về trang trước, nếu không có thì về Trang chủ.
-    document.querySelector(".back-button")?.addEventListener("click", () => {
-      if (history.length > 1) history.back();
-      else location.href = "index.html";
-    });
-
-    // Thẻ mục đang chọn đổi theo mục được bấm.
-    document.querySelectorAll(".detail-tabs a").forEach((tab) => {
-      tab.addEventListener("click", () => {
-        document.querySelectorAll(".detail-tabs a").forEach((item) => item.classList.remove("is-active"));
-        tab.classList.add("is-active");
-      });
-    });
-
-    // Mở và đóng dropdown Các loài hoa.
-    const dropdownWrap = document.querySelector(".nav-dropdown");
-    const dropdownButton = document.querySelector(".nav-dropdown-button");
-    function setDropdown(open) {
-      dropdownWrap?.classList.toggle("is-open", open);
-      dropdownButton?.setAttribute("aria-expanded", String(open));
-    }
-    dropdownButton?.addEventListener("click", () => setDropdown(!dropdownWrap.classList.contains("is-open")));
-    document.addEventListener("click", (event) => {
-      if (!dropdownWrap?.contains(event.target)) setDropdown(false);
-    });
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") setDropdown(false);
-    });
-
-    // Menu dành cho màn hình nhỏ.
-    const navToggle = document.querySelector(".nav-toggle");
-    const navMenu = document.querySelector(".nav-menu");
-    navToggle?.addEventListener("click", () => {
-      const open = navMenu.classList.toggle("is-open");
-      navToggle.setAttribute("aria-expanded", String(open));
-      navToggle.setAttribute("aria-label", open ? "Đóng menu" : "Mở menu");
-    });
-  </script>
+  <script src="../js/navbar.js" defer></script>
+  <script src="../js/species-detail.js" defer></script>
 </body>
 </html>

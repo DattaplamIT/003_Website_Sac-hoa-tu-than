@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <!-- Trang Độc tính: nơi duy nhất trình bày mức độ độc và chi tiết độc của từng loài. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sắc Hoa Tử Thần — mức độ độc, độc tố, bộ phận gây độc, triệu chứng và cách phòng tránh của các loài hoa đẹp nhưng nguy hiểm.">
+  <title>Độc tính — Sắc Hoa Tử Thần</title>
+  <!-- Tải trước font chính để trang không giật khi hiện. -->
+  <link rel="preload" href="../assets/fonts/noto-serif-display-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/noto-serif-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/noto-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/noto-sans-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="../../public/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/footer.css">
+  <link rel="stylesheet" href="../css/toxicity.css">
+</head>
+<body>
+  <!-- Thanh điều hướng dùng chung cho toàn bộ website. -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Điều hướng chính">
+      <a class="brand" href="../../index.html" aria-label="Sắc Hoa Tử Thần — về Trang chủ">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M32 4c7 9 7 19 0 28C25 23 25 13 32 4Z"/>
+          <path d="M60 32c-9 7-19 7-28 0 9-7 19-7 28 0Z"/>
+          <path d="M32 60c-7-9-7-19 0-28 7 9 7 19 0 28Z"/>
+          <path d="M4 32c9-7 19-7 28 0-9 7-19 7-28 0Z"/>
+        </svg>
+        <span class="brand-name">SẮC HOA<br>TỬ THẦN</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Mở menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="primary-menu">
+        <a class="nav-link" href="../../index.html">Trang chủ</a>
+        <div class="nav-dropdown">
+          <button class="nav-link nav-dropdown-button" type="button" aria-expanded="false" aria-haspopup="true">
+            Các loài hoa
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <!-- Danh sách loài trong dropdown được tạo từ dữ liệu local. -->
+          <div class="species-dropdown" role="menu" aria-label="Danh sách các loài hoa"></div>
+        </div>
+        <a class="nav-link is-active" href="toxicity.html" aria-current="page">Độc tính</a>
+        <a class="nav-link" href="#" data-page="culture">Văn hóa</a>
+        <a class="nav-link" href="#" data-page="medical-care">Xử lý y tế</a>
+        <button class="search-button" type="button" aria-label="Tìm kiếm">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="toxicity-page">
+    <!-- Phần mở đầu của trang Độc tính, có nút quay lại. -->
+    <section class="toxicity-hero">
+      <button class="back-button" type="button"><span aria-hidden="true">←</span> Quay lại</button>
+      <p class="toxicity-kicker">Hồ sơ an toàn</p>
+      <h1>Độc tính</h1>
+      <p class="toxicity-intro">Vẻ đẹp của những loài hoa này đi cùng độc tố thật. Trang này trình bày chi tiết mức độ độc, độc tố chính, bộ phận gây độc, triệu chứng và cách phòng tránh của từng loài.</p>
+      <div class="toxicity-scale" aria-label="Thang mức độ độc từ 1 đến 5">
+        <span class="scale-step level-1">1 · Thấp</span>
+        <span class="scale-step level-2">2 · Thấp – trung bình</span>
+        <span class="scale-step level-3">3 · Trung bình</span>
+        <span class="scale-step level-4">4 · Cao</span>
+        <span class="scale-step level-5">5 · Rất nguy hiểm</span>
+      </div>
+      <p class="scale-note" id="scale-note"></p>
+    </section>
+
+    <!-- Thẻ hồ sơ độc tính từng loài được tạo từ dữ liệu local. -->
+    <section class="toxicity-list" aria-label="Hồ sơ độc tính từng loài"></section>
+
+    <!-- Cảnh báo khẩn cấp cuối trang. -->
+    <section class="toxicity-alert">
+      <h2>Khi nghi ngờ ngộ độc</h2>
+      <p>Không tự gây nôn. Giữ lại mẫu cây hoặc ảnh chụp loài hoa đã tiếp xúc, rồi liên hệ ngay cơ sở y tế hoặc gọi cấp cứu.</p>
+      <a class="alert-call" href="tel:115">Gọi cấp cứu 115</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 4c7 9 7 19 0 28C25 23 25 13 32 4Z"/>
+        <path d="M60 32c-9 7-19 7-28 0 9-7 19-7 28 0Z"/>
+        <path d="M32 60c-7-9-7-19 0-28 7 9 7 19 0 28Z"/>
+        <path d="M4 32c9-7 19-7 28 0-9 7-19 7-28 0Z"/>
+      </svg>
+      <div>
+        <p class="footer-name">SẮC HOA<br>TỬ THẦN</p>
+        <p class="footer-slogan">Hiểu biết để bảo vệ bản thân và thiên nhiên</p>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="Liên kết nhanh">
+      <h2>Liên kết nhanh</h2>
+      <a href="../../index.html">Trang chủ</a>
+      <a href="../../index.html#species">Các loài hoa</a>
+      <a href="#" data-page="culture">Văn hóa</a>
+      <a href="#" data-page="medical-care">Xử lý y tế</a>
+    </nav>
+    <div class="footer-sources">
+      <h2>Nguồn tham khảo</h2>
+      <p>Wikipedia</p>
+      <p>Kew</p>
+      <p>Báo chí, Chuyên gia</p>
+      <p>Sách thực vật học</p>
+    </div>
+    <div class="footer-social" aria-label="Mạng xã hội">
+      <a href="#" aria-label="Facebook">f</a>
+      <a href="#" aria-label="YouTube">▶</a>
+      <a href="#" aria-label="Pinterest">P</a>
+    </div>
+    <p class="copyright">© 2025 Sắc Hoa Tử Thần. &nbsp; Khám phá vẻ đẹp, hiểu rõ nguy cơ.</p>
+  </footer>
+
+  <script src="../js/navbar.js" defer></script>
+  <script src="../js/toxicity.js" defer></script>
+</body>
+</html>

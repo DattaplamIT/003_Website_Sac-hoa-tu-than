@@ -9,12 +9,14 @@
 .detail-hero-content { position: relative; z-index: 2; align-self: start; padding: 26px 20px 48px clamp(28px, 5vw, 76px); }
 .back-button {
   display: inline-flex; gap: 10px; align-items: center; margin-bottom: 30px;
-  border: 0; background: none; color: var(--cream-100); font: inherit; font-size: 17px; cursor: pointer;
+  padding: 10px 22px; border: 1.5px solid var(--gold-400); border-radius: 999px;
+  box-shadow: inset 0 0 0 3px #173527, inset 0 0 0 4px rgba(201,162,75,.55);
+  background: transparent; color: var(--cream-100); font: inherit; font-size: 17px; cursor: pointer;
 }
 .back-button:hover { color: #f0dfbd; }
 .detail-hero h1 { margin: 0; font-family: "Noto Serif", Georgia, serif; font-size: clamp(46px, 5vw, 72px); font-weight: 600; line-height: 1.08; }
 .detail-latin { margin: 12px 0 22px; font-family: "Noto Serif", Georgia, serif; font-size: clamp(24px, 2.6vw, 36px); font-style: italic; color: #f1ead8; }
-.detail-tagline { max-width: 520px; margin: 0; font-size: 19px; line-height: 1.55; color: #f1ead8; }
+.detail-tagline { min-height: 4.65em; max-width: 520px; margin: 0; font-size: 19px; line-height: 1.55; color: #f1ead8; }
 .detail-hero-media { position: relative; min-height: 430px; }
 .detail-hero-media::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #122a20 0%, rgb(18 42 32 / 45%) 20%, transparent 50%); }
 .detail-hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
@@ -39,7 +41,7 @@
   box-shadow: 0 14px 34px rgb(60 45 20 / 14%); color: #24352c;
 }
 .intro-illustration img { width: 100%; max-height: 340px; object-fit: contain; mix-blend-mode: multiply; }
-.intro-text { position: relative; z-index: 1; display: grid; gap: 30px; }
+.intro-text { min-height: 250px; align-content: center; position: relative; z-index: 1; display: grid; gap: 30px; }
 .intro-text h2 { margin: 0 0 8px; font-family: "Noto Serif", Georgia, serif; font-size: clamp(22px, 2.2vw, 30px); }
 .intro-icon { color: #40513f; margin-right: 8px; }
 .intro-text p { margin: 0; max-width: 640px; font-size: 18px; line-height: 1.55; }
@@ -87,3 +89,19 @@
   .detail-block-text { padding: 32px 24px 8px; }
   .toxicity-media, .culture-media { min-height: 240px; }
 }
+
+/* Giữ sẵn kích thước các khối trước khi JavaScript điền nội dung loài. */
+.detail-hero-content { min-height: 360px; }
+.intro-illustration { min-height: 300px; display: grid; place-items: center; }
+#species-classification { min-height: 3.1em; }
+#species-biology { min-height: 4.65em; }
+#species-toxicity, #species-culture { min-height: 4.8em; }
+.other-names p { min-height: 1.55em; }
+@media (max-width: 760px) { .detail-hero-content { min-height: 320px; } }
+.detail-hero { min-height: 548px; }
+.detail-hero-media { min-height: 548px; }
+@media (max-width: 760px) { .detail-hero { min-height: 0; } .detail-hero-media { min-height: 300px; } }
+/* Ảnh nền khối không tự đẩy chiều cao bố cục khi tải xong. */
+.detail-hero-media img, .culture-media img { position: absolute; inset: 0; }
+.detail-hero { min-height: 500px; }
+.detail-hero-media { min-height: 500px; }

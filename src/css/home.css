@@ -131,6 +131,7 @@
   text-align: center;
 }
 .species-grid {
+  min-height: 338px;
   position: relative;
   z-index: 1;
   display: grid;
@@ -285,3 +286,10 @@
   .hero h1 { font-size: 54px; }
   .warning { grid-template-columns: 1fr; text-align: center; justify-items: center; }
 }
+
+/* Khung chờ giữ đúng chiều cao thẻ loài trước khi JavaScript tạo thẻ thật. */
+.species-card-skeleton { min-height: 338px; background: linear-gradient(180deg, #d9c9a8, #173527 55%); }
+@media (max-width: 980px) { .species-grid { min-height: 700px; } }
+@media (max-width: 640px) { .species-grid { min-height: 1400px; } }
+/* Ảnh hero và ảnh phần Vì sao không tự đẩy chiều cao bố cục khi tải xong. */
+.hero-media img, .why-media img { position: absolute; inset: 0; }

@@ -6,13 +6,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Sắc Hoa Tử Thần — khám phá những loài hoa đẹp nhưng nguy hiểm và hiểu rõ nguy cơ để ngắm hoa an toàn.">
   <title>Sắc Hoa Tử Thần</title>
+  <!-- Tải trước font và ảnh chính để trang không giật khi hiện. -->
+  <link rel="preload" href="src/assets/fonts/noto-serif-display-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="src/assets/fonts/noto-serif-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="src/assets/fonts/noto-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="src/assets/fonts/noto-sans-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="src/assets/images/home/hero-lily-of-the-valley.webp" as="image" fetchpriority="high">
   <link rel="icon" href="public/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="src/styles/tokens.css">
-  <link rel="stylesheet" href="src/styles/base.css">
-  <link rel="stylesheet" href="src/components/navbar/navbar.css">
-  <link rel="stylesheet" href="src/components/species-card/species-card.css">
-  <link rel="stylesheet" href="src/components/footer/footer.css">
-  <link rel="stylesheet" href="src/pages/home/home.css">
+  <link rel="stylesheet" href="src/css/tokens.css">
+  <link rel="stylesheet" href="src/css/base.css">
+  <link rel="stylesheet" href="src/css/navbar.css">
+  <link rel="stylesheet" href="src/css/species-card.css">
+  <link rel="stylesheet" href="src/css/footer.css">
+  <link rel="stylesheet" href="src/css/home.css">
 </head>
 <body>
   <!-- Thanh điều hướng dùng chung cho toàn bộ website. -->
@@ -42,7 +48,7 @@
           <!-- Danh sách loài trong dropdown được tạo từ dữ liệu local. -->
           <div class="species-dropdown" role="menu" aria-label="Danh sách các loài hoa"></div>
         </div>
-        <a class="nav-link" href="#" data-page="toxicity">Độc tính</a>
+        <a class="nav-link" href="src/pages/toxicity.html">Độc tính</a>
         <a class="nav-link" href="#" data-page="culture">Văn hóa</a>
         <a class="nav-link" href="#" data-page="medical-care">Xử lý y tế</a>
         <button class="search-button" type="button" aria-label="Tìm kiếm">
@@ -63,7 +69,7 @@
         <a class="hero-button" href="#species">Khám phá ngay <span aria-hidden="true">→</span></a>
       </div>
       <div class="hero-media" aria-hidden="true">
-        <img src="src/assets/images/home/hero-lily-of-the-valley.webp" alt="">
+        <img src="src/assets/images/home/hero-lily-of-the-valley.webp" width="1400" height="1280" fetchpriority="high" alt="">
       </div>
     </section>
 
@@ -76,7 +82,7 @@
         <span aria-hidden="true"></span>
       </div>
       <!-- Thẻ loài hoa được tạo từ dữ liệu local trong src/data/species.json. -->
-      <div class="species-grid"></div>
+      <div class="species-grid" aria-busy="true"><div class="species-card species-card-skeleton" aria-hidden="true"></div><div class="species-card species-card-skeleton" aria-hidden="true"></div><div class="species-card species-card-skeleton" aria-hidden="true"></div><div class="species-card species-card-skeleton" aria-hidden="true"></div></div>
     </section>
 
     <!-- Lý do những loài hoa đẹp có thể nguy hiểm. -->
@@ -109,10 +115,10 @@
             <p>Hướng dẫn xử lý<br>y tế kịp thời</p>
           </article>
         </div>
-        <a class="why-button" href="#" data-page="toxicity">Tìm hiểu sâu hơn <span aria-hidden="true">→</span></a>
+        <a class="why-button" href="src/pages/toxicity.html">Tìm hiểu sâu hơn <span aria-hidden="true">→</span></a>
       </div>
       <div class="why-media" aria-hidden="true">
-        <img src="src/assets/images/home/why-dangerous-hydrangea.webp" alt="">
+        <img src="src/assets/images/home/why-dangerous-hydrangea.webp" width="1400" height="685" loading="lazy" decoding="async" alt="">
       </div>
     </section>
 
@@ -170,56 +176,7 @@
     <p class="copyright">© 2025 Sắc Hoa Tử Thần. &nbsp; Khám phá vẻ đẹp, hiểu rõ nguy cơ.</p>
   </footer>
 
-  <script>
-    // Đọc dữ liệu loài hoa local rồi tạo dropdown và thẻ loài trên Trang chủ.
-    fetch("src/data/species.json")
-      .then((response) => response.json())
-      .then((species) => {
-        const dropdown = document.querySelector(".species-dropdown");
-        if (dropdown) {
-          dropdown.innerHTML = species.map((item) => `
-            <a href="species-detail.html?species=${item.id}" role="menuitem">
-              <img src="${item.image}" alt="">
-              <span>${item.name}</span>
-            </a>`).join("");
-        }
-        const speciesGrid = document.querySelector(".species-grid");
-        if (speciesGrid) {
-          speciesGrid.innerHTML = species.map((item) => `
-            <article class="species-card">
-              <div class="species-card-image"><img src="${item.image}" alt="${item.alt}"></div>
-              <div class="species-card-body">
-                <h3>${item.name}</h3>
-                <p class="latin-name">${item.latinName}</p>
-                <a class="species-card-link" href="species-detail.html?species=${item.id}">Tìm hiểu thêm <span aria-hidden="true">→</span></a>
-              </div>
-            </article>`).join("");
-        }
-      });
-
-    // Mở và đóng dropdown Các loài hoa.
-    const dropdownWrap = document.querySelector(".nav-dropdown");
-    const dropdownButton = document.querySelector(".nav-dropdown-button");
-    function setDropdown(open) {
-      dropdownWrap?.classList.toggle("is-open", open);
-      dropdownButton?.setAttribute("aria-expanded", String(open));
-    }
-    dropdownButton?.addEventListener("click", () => setDropdown(!dropdownWrap.classList.contains("is-open")));
-    document.addEventListener("click", (event) => {
-      if (!dropdownWrap?.contains(event.target)) setDropdown(false);
-    });
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") setDropdown(false);
-    });
-
-    // Menu dành cho màn hình nhỏ.
-    const navToggle = document.querySelector(".nav-toggle");
-    const navMenu = document.querySelector(".nav-menu");
-    navToggle?.addEventListener("click", () => {
-      const open = navMenu.classList.toggle("is-open");
-      navToggle.setAttribute("aria-expanded", String(open));
-      navToggle.setAttribute("aria-label", open ? "Đóng menu" : "Mở menu");
-    });
-  </script>
+  <script src="src/js/navbar.js" defer></script>
+  <script src="src/js/home.js" defer></script>
 </body>
 </html>
