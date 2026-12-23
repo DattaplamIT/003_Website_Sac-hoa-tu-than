@@ -1,0 +1,184 @@
+/* Thanh điều hướng và dropdown Các loài hoa. */
+.site-header {
+  position: relative;
+  z-index: 50;
+  background: linear-gradient(180deg, #10251c, var(--forest-900));
+  border-bottom: 1px solid rgb(221 192 138 / 28%);
+}
+.navbar {
+  width: min(1440px, 100%);
+  min-height: 76px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 58px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 34px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--cream-100);
+  flex: 0 0 auto;
+}
+.brand-mark {
+  width: 46px;
+  height: 46px;
+  fill: none;
+  stroke: var(--cream-100);
+  stroke-width: 2.4;
+}
+.brand-name {
+  font-family: "Noto Serif Display", Georgia, serif;
+  font-size: 19px;
+  line-height: 1.08;
+  letter-spacing: .04em;
+}
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 2.7vw, 42px);
+}
+.nav-link {
+  position: relative;
+  padding: 27px 0 24px;
+  border: 0;
+  background: none;
+  color: var(--cream-100);
+  font-family: "Noto Serif", Georgia, serif;
+  font-size: 17px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: 17px;
+  height: 2px;
+  background: #c96a72;
+  transition: right .25s ease;
+}
+.nav-link:hover::after,
+.nav-link.is-active::after { right: 0; }
+.nav-dropdown { position: relative; }
+.nav-dropdown-button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.nav-dropdown-button svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  transition: transform .25s ease;
+}
+.nav-dropdown.is-open .nav-dropdown-button svg { transform: rotate(180deg); }
+.species-dropdown {
+  position: absolute;
+  top: calc(100% - 8px);
+  left: 50%;
+  width: 330px;
+  padding: 10px;
+  border: 1px solid rgb(201 168 106 / 45%);
+  border-radius: 18px;
+  background: var(--cream-50);
+  box-shadow: 0 24px 55px rgb(0 0 0 / 32%);
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, 8px);
+  transition: .22s ease;
+}
+.nav-dropdown.is-open .species-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+.species-dropdown a {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 12px;
+  border-radius: 13px;
+  color: var(--forest-900);
+  font-family: "Noto Serif", Georgia, serif;
+  font-size: 20px;
+}
+.species-dropdown a:hover,
+.species-dropdown a:focus-visible { background: #efe3cb; }
+.species-dropdown img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.search-button {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--cream-100);
+  cursor: pointer;
+}
+.search-button:hover { background: rgb(246 238 220 / 12%); }
+.search-button svg {
+  width: 25px;
+  height: 25px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.nav-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgb(246 238 220 / 35%);
+  border-radius: 10px;
+  background: transparent;
+  cursor: pointer;
+}
+.nav-toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  margin: 5px auto;
+  background: var(--cream-100);
+}
+
+@media (max-width: 920px) {
+  .navbar { min-height: 68px; }
+  .nav-toggle { display: block; }
+  .nav-menu {
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px 22px 22px;
+    background: var(--forest-900);
+    border-top: 1px solid rgb(221 192 138 / 25%);
+  }
+  .nav-menu.is-open { display: flex; }
+  .nav-link { padding: 14px 2px; text-align: left; }
+  .nav-link::after { bottom: 8px; }
+  .species-dropdown {
+    position: static;
+    width: 100%;
+    margin: 4px 0 10px;
+    transform: none;
+    display: none;
+  }
+  .nav-dropdown.is-open .species-dropdown { display: block; transform: none; }
+  .search-button { margin-top: 8px; }
+}

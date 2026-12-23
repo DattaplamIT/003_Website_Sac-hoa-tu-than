@@ -1,0 +1,61 @@
+/* Biến màu và font dùng chung; font được lưu ngay trong thư mục dự án. */
+@font-face {
+  font-family: "Noto Serif Display";
+  src: url("../assets/fonts/noto-serif-display-semibold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Serif";
+  src: url("../assets/fonts/noto-serif-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Serif";
+  src: url("../assets/fonts/noto-serif-semibold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Serif";
+  src: url("../assets/fonts/noto-serif-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans";
+  src: url("../assets/fonts/noto-sans-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans";
+  src: url("../assets/fonts/noto-sans-semibold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --forest-950: #0d2119;
+  --forest-900: #122a20;
+  --forest-800: #173527;
+  --forest-700: #214534;
+  --cream-50: #fbf6ea;
+  --cream-100: #f6eedc;
+  --cream-200: #eee1c8;
+  --gold-400: #c9a86a;
+  --gold-300: #ddc08a;
+  --burgundy-700: #7a1f2d;
+  --burgundy-600: #8d2a39;
+  --ink: #1c3028;
+  --muted: #5d6d63;
+  --warning-bg: #f4ddd6;
+  --shadow-card: 0 14px 34px rgb(13 33 25 / 18%);
+}

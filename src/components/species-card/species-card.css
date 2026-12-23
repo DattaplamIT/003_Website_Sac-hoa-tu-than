@@ -1,0 +1,62 @@
+/* Thẻ loài hoa trên Trang chủ. */
+.species-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 18px;
+  background: var(--forest-900);
+  box-shadow: var(--shadow-card);
+  color: var(--cream-50);
+}
+.species-card-image {
+  height: 188px;
+  overflow: hidden;
+}
+.species-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .45s ease;
+}
+.species-card:hover .species-card-image img { transform: scale(1.045); }
+.species-card-body {
+  flex: 1;
+  min-height: 150px;
+  padding: 15px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(180deg, #173527, #10251c);
+}
+.species-card h3 {
+  margin: 0;
+  font-family: "Noto Serif", Georgia, serif;
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 1.18;
+  min-height: 2.36em;
+  display: flex;
+  align-items: center;
+}
+.species-card .latin-name {
+  margin: 5px 0 14px;
+  color: #e8dcc4;
+  font-family: "Noto Serif", Georgia, serif;
+  font-size: 16px;
+  font-style: italic;
+}
+.species-card-link {
+  margin-top: auto;
+  min-width: 168px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgb(246 238 220 / 16%);
+  color: var(--cream-50);
+  font-size: 14px;
+  transition: background .25s ease, transform .25s ease;
+}
+.species-card-link:hover {
+  background: var(--burgundy-600);
+  transform: translateY(-1px);
+}

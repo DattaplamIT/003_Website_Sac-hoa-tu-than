@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Biểu tượng bốn cánh hoa của Sắc Hoa Tử Thần. -->
+  <rect width="64" height="64" rx="14" fill="#122a20"/>
+  <g fill="none" stroke="#ddc08a" stroke-width="3">
+    <path d="M32 7c6 8 6 16 0 25-6-9-6-17 0-25Z"/>
+    <path d="M57 32c-8 6-16 6-25 0 9-6 17-6 25 0Z"/>
+    <path d="M32 57c-6-8-6-16 0-25 6 9 6 17 0 25Z"/>
+    <path d="M7 32c8-6 16-6 25 0-9 6-17 6-25 0Z"/>
+  </g>
+</svg>

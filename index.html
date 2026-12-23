@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <!-- Trang chủ Sắc Hoa Tử Thần: mọi tài sản đều nằm trong thư mục dự án. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sắc Hoa Tử Thần — khám phá những loài hoa đẹp nhưng nguy hiểm và hiểu rõ nguy cơ để ngắm hoa an toàn.">
+  <title>Sắc Hoa Tử Thần</title>
+  <link rel="icon" href="public/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/styles/tokens.css">
+  <link rel="stylesheet" href="src/styles/base.css">
+  <link rel="stylesheet" href="src/components/navbar/navbar.css">
+  <link rel="stylesheet" href="src/components/species-card/species-card.css">
+  <link rel="stylesheet" href="src/components/footer/footer.css">
+  <link rel="stylesheet" href="src/pages/home/home.css">
+</head>
+<body>
+  <!-- Thanh điều hướng dùng chung cho toàn bộ website. -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Điều hướng chính">
+      <a class="brand" href="index.html" aria-label="Sắc Hoa Tử Thần — về Trang chủ">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M32 4c7 9 7 19 0 28C25 23 25 13 32 4Z"/>
+          <path d="M60 32c-9 7-19 7-28 0 9-7 19-7 28 0Z"/>
+          <path d="M32 60c-7-9-7-19 0-28 7 9 7 19 0 28Z"/>
+          <path d="M4 32c9-7 19-7 28 0-9 7-19 7-28 0Z"/>
+        </svg>
+        <span class="brand-name">SẮC HOA<br>TỬ THẦN</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Mở menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="primary-menu">
+        <a class="nav-link is-active" href="index.html" aria-current="page">Trang chủ</a>
+        <div class="nav-dropdown">
+          <button class="nav-link nav-dropdown-button" type="button" aria-expanded="false" aria-haspopup="true">
+            Các loài hoa
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <!-- Danh sách loài trong dropdown được tạo từ dữ liệu local. -->
+          <div class="species-dropdown" role="menu" aria-label="Danh sách các loài hoa"></div>
+        </div>
+        <a class="nav-link" href="#" data-page="toxicity">Độc tính</a>
+        <a class="nav-link" href="#" data-page="culture">Văn hóa</a>
+        <a class="nav-link" href="#" data-page="medical-care">Xử lý y tế</a>
+        <button class="search-button" type="button" aria-label="Tìm kiếm">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Phần mở đầu của Trang chủ. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-branch" src="src/assets/images/home/botanical-branch-left.webp" alt="" aria-hidden="true">
+      <div class="hero-content">
+        <h1 id="hero-title">SẮC HOA<br>TỬ THẦN</h1>
+        <p class="hero-tagline">Vẻ đẹp ẩn giấu hiểm nguy</p>
+        <p class="hero-description">Thiên nhiên muôn hình muôn vẻ, mỗi loài đều có cách riêng để tự bảo tồn mình. Nhiều loài hoa khoác lên vẻ đẹp rực rỡ nhưng lại giấu trong mình những độc tố mạnh mẽ...</p>
+        <a class="hero-button" href="#species">Khám phá ngay <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-media" aria-hidden="true">
+        <img src="src/assets/images/home/hero-lily-of-the-valley.webp" alt="">
+      </div>
+    </section>
+
+    <!-- Bốn loài hoa nổi bật trên Trang chủ. -->
+    <section class="species-section" id="species" aria-labelledby="species-title">
+      <img class="species-branch" src="src/assets/images/home/botanical-branch-cream.webp" alt="" aria-hidden="true">
+      <div class="section-heading">
+        <span aria-hidden="true"></span>
+        <h2 id="species-title">Khám phá các loài hoa độc</h2>
+        <span aria-hidden="true"></span>
+      </div>
+      <!-- Thẻ loài hoa được tạo từ dữ liệu local trong src/data/species.json. -->
+      <div class="species-grid"></div>
+    </section>
+
+    <!-- Lý do những loài hoa đẹp có thể nguy hiểm. -->
+    <section class="why-section" aria-labelledby="why-title">
+      <div class="why-content">
+        <h2 id="why-title">Vì sao những loài hoa đẹp lại nguy hiểm?</h2>
+        <div class="why-grid">
+          <article class="why-item">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21"/><path d="M16 31c-3-2-5-6-5-10a13 13 0 0 1 26 0c0 4-2 8-5 10v5H16v-5Z"/><circle cx="18" cy="24" r="3"/><circle cx="30" cy="24" r="3"/><path d="M24 27v5M20 36v-4M28 36v-4"/></svg>
+            </span>
+            <p>Thành phần<br>độc tố đa dạng</p>
+          </article>
+          <article class="why-item">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21"/><path d="M24 35S12 27 12 18a7 7 0 0 1 12-4 7 7 0 0 1 12 4c0 9-12 17-12 17Z"/><path d="M15 24h6l2-4 4 8 2-4h4"/></svg>
+            </span>
+            <p>Tác động đến<br>cơ thể người</p>
+          </article>
+          <article class="why-item">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21"/><path d="M24 16c-3-3-8-4-12-3v20c4-1 9 0 12 3 3-3 8-4 12-3V13c-4-1-9 0-12 3v20Z"/></svg>
+            </span>
+            <p>Giá trị văn hóa<br>đầy đặc sắc</p>
+          </article>
+          <article class="why-item">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21"/><path d="M24 10 36 15v9c0 8-5 12-12 15C17 36 12 32 12 24v-9l12-5Z"/><path d="M24 18v12M18 24h12"/></svg>
+            </span>
+            <p>Hướng dẫn xử lý<br>y tế kịp thời</p>
+          </article>
+        </div>
+        <a class="why-button" href="#" data-page="toxicity">Tìm hiểu sâu hơn <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="why-media" aria-hidden="true">
+        <img src="src/assets/images/home/why-dangerous-hydrangea.webp" alt="">
+      </div>
+    </section>
+
+    <!-- Cảnh báo cấp cứu luôn nằm phía trên chân trang. -->
+    <section class="warning" aria-label="Cảnh báo quan trọng">
+      <span class="warning-icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><path d="M32 6 60 54H4L32 6Z"/><path d="M32 24v16"/><circle cx="32" cy="47" r="2.5"/></svg>
+      </span>
+      <div class="warning-text">
+        <h2>CẢNH BÁO QUAN TRỌNG</h2>
+        <p>Khi nghi ngờ ngộ độc, hãy liên hệ ngay cơ sở y tế hoặc gọi cấp cứu.</p>
+      </div>
+      <a class="emergency" href="tel:115">
+        <span class="phone-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M10 7h8l4 11-6 5a29 29 0 0 0 13 13l5-6 11 4v8a4 4 0 0 1-4 4C22 44 4 26 6 11a4 4 0 0 1 4-4Z"/></svg>
+        </span>
+        <span><strong>115</strong><small>Số cấp cứu y tế<br>tại Việt Nam</small></span>
+      </a>
+    </section>
+  </main>
+
+  <!-- Chân trang dùng chung cho toàn bộ website. -->
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 4c7 9 7 19 0 28C25 23 25 13 32 4Z"/>
+        <path d="M60 32c-9 7-19 7-28 0 9-7 19-7 28 0Z"/>
+        <path d="M32 60c-7-9-7-19 0-28 7 9 7 19 0 28Z"/>
+        <path d="M4 32c9-7 19-7 28 0-9 7-19 7-28 0Z"/>
+      </svg>
+      <div>
+        <p class="footer-name">SẮC HOA<br>TỬ THẦN</p>
+        <p class="footer-slogan">Hiểu biết để bảo vệ bản thân và thiên nhiên</p>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="Liên kết nhanh">
+      <h2>Liên kết nhanh</h2>
+      <a href="index.html">Trang chủ</a>
+      <a href="#species">Các loài hoa</a>
+      <a href="#" data-page="culture">Văn hóa</a>
+      <a href="#" data-page="medical-care">Xử lý y tế</a>
+    </nav>
+    <div class="footer-sources">
+      <h2>Nguồn tham khảo</h2>
+      <p>Wikipedia</p>
+      <p>Kew</p>
+      <p>Báo chí, Chuyên gia</p>
+      <p>Sách thực vật học</p>
+    </div>
+    <div class="footer-social" aria-label="Mạng xã hội">
+      <a href="#" aria-label="Facebook">f</a>
+      <a href="#" aria-label="YouTube">▶</a>
+      <a href="#" aria-label="Pinterest">P</a>
+    </div>
+    <p class="copyright">© 2025 Sắc Hoa Tử Thần. &nbsp; Khám phá vẻ đẹp, hiểu rõ nguy cơ.</p>
+  </footer>
+
+  <script>
+    // Đọc dữ liệu loài hoa local rồi tạo dropdown và thẻ loài trên Trang chủ.
+    fetch("src/data/species.json")
+      .then((response) => response.json())
+      .then((species) => {
+        const dropdown = document.querySelector(".species-dropdown");
+        if (dropdown) {
+          dropdown.innerHTML = species.map((item) => `
+            <a href="species-detail.html?species=${item.id}" role="menuitem">
+              <img src="${item.image}" alt="">
+              <span>${item.name}</span>
+            </a>`).join("");
+        }
+        const speciesGrid = document.querySelector(".species-grid");
+        if (speciesGrid) {
+          speciesGrid.innerHTML = species.map((item) => `
+            <article class="species-card">
+              <div class="species-card-image"><img src="${item.image}" alt="${item.alt}"></div>
+              <div class="species-card-body">
+                <h3>${item.name}</h3>
+                <p class="latin-name">${item.latinName}</p>
+                <a class="species-card-link" href="species-detail.html?species=${item.id}">Tìm hiểu thêm <span aria-hidden="true">→</span></a>
+              </div>
+            </article>`).join("");
+        }
+      });
+
+    // Mở và đóng dropdown Các loài hoa.
+    const dropdownWrap = document.querySelector(".nav-dropdown");
+    const dropdownButton = document.querySelector(".nav-dropdown-button");
+    function setDropdown(open) {
+      dropdownWrap?.classList.toggle("is-open", open);
+      dropdownButton?.setAttribute("aria-expanded", String(open));
+    }
+    dropdownButton?.addEventListener("click", () => setDropdown(!dropdownWrap.classList.contains("is-open")));
+    document.addEventListener("click", (event) => {
+      if (!dropdownWrap?.contains(event.target)) setDropdown(false);
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") setDropdown(false);
+    });
+
+    // Menu dành cho màn hình nhỏ.
+    const navToggle = document.querySelector(".nav-toggle");
+    const navMenu = document.querySelector(".nav-menu");
+    navToggle?.addEventListener("click", () => {
+      const open = navMenu.classList.toggle("is-open");
+      navToggle.setAttribute("aria-expanded", String(open));
+      navToggle.setAttribute("aria-label", open ? "Đóng menu" : "Mở menu");
+    });
+  </script>
+</body>
+</html>

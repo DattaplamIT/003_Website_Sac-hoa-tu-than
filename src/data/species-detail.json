@@ -1,0 +1,58 @@
+[
+  {
+    "id": "lily-of-the-valley",
+    "name": "Hoa Linh Lan",
+    "latinName": "Convallaria majalis",
+    "tagline": "Loài hoa nhỏ bé nhưng ẩn chứa độc tố mạnh mẽ, đồng thời mang nhiều ý nghĩa văn hóa sâu sắc...",
+    "heroImage": "src/assets/images/home/hero-lily-of-the-valley.webp",
+    "introImage": "src/assets/images/species-detail/lily-of-the-valley-botanical.webp",
+    "classification": "Thuộc chi Convallaria, họ Asparagaceae, có nguồn gốc ở vùng ôn đới Bắc bán cầu.",
+    "biology": "Cây thân thảo lâu năm, cao 15–30 cm, lá xanh bóng hình bầu dục, hoa trắng hình chuông, thơm ngọt, nở thành chùm rủ vào mùa xuân; quả chín có màu đỏ.",
+    "toxicityBrief": "Lá và hoa chứa các glycoside tim (như convallatoxin), nguy hiểm nếu ăn phải, đặc biệt với trẻ nhỏ và thú cưng. Chi tiết độc tính xem ở tab Độc tính.",
+    "culture": "Linh Lan là biểu tượng của sự trong trắng và may mắn, được ưa chuộng tại Pháp — nơi hoa được tặng vào ngày 1/5 — và là quốc hoa của Phần Lan.",
+    "cultureImage": "src/assets/images/species/lily-of-the-valley-card.webp",
+    "otherNames": "Lan chuông, Muguet (tiếng Pháp), Lily of the Valley (tiếng Anh)."
+  },
+  {
+    "id": "angel-trumpet",
+    "name": "Hoa Loa Kèn Thiên Thần",
+    "latinName": "Brugmansia spp.",
+    "tagline": "Những chiếc loa kèn rủ xuống đầy mê hoặc, nhưng ẩn sau hương thơm là độc tố thần kinh mạnh...",
+    "heroImage": "src/assets/images/species/angel-trumpet-card.webp",
+    "introImage": "src/assets/images/species/angel-trumpet-card.webp",
+    "classification": "Thuộc chi Brugmansia, họ Cà (Solanaceae), có nguồn gốc ở Nam Mỹ.",
+    "biology": "Cây bụi hoặc cây gỗ nhỏ, hoa lớn hình loa kèn rủ xuống, nở về đêm và tỏa hương mạnh; màu hoa từ trắng, vàng tới hồng cam.",
+    "toxicityBrief": "Mọi bộ phận chứa alkaloid tropane như scopolamine và atropine, nguy hiểm nếu ăn phải hoặc tiếp xúc với nhựa cây rồi chạm vào mắt. Chi tiết độc tính xem ở tab Độc tính.",
+    "culture": "Được trồng làm cảnh ở nhiều vùng ấm nhờ hoa lớn và hương thơm, đồng thời gắn với nhiều truyền thuyết dân gian ở Nam Mỹ.",
+    "cultureImage": "src/assets/images/species/angel-trumpet-card.webp",
+    "otherNames": "Angel's Trumpet (tiếng Anh), Brugmansia."
+  },
+  {
+    "id": "hydrangea",
+    "name": "Hoa Cẩm Tú Cầu",
+    "latinName": "Hydrangea",
+    "tagline": "Chùm hoa tròn đầy đổi màu theo đất, đẹp dịu dàng nhưng không phải để nếm thử...",
+    "heroImage": "src/assets/images/species/hydrangea-card.webp",
+    "introImage": "src/assets/images/species/hydrangea-card.webp",
+    "classification": "Thuộc chi Hydrangea, họ Hydrangeaceae, phân bố ở Đông Á và châu Mỹ.",
+    "biology": "Cây bụi, hoa mọc thành chùm lớn; màu hoa có thể chuyển giữa hồng và xanh tím tùy độ pH của đất.",
+    "toxicityBrief": "Lá và nụ hoa chứa glycoside sinh cyanide (hydragin), nguy hiểm nếu ăn phải. Chi tiết độc tính xem ở tab Độc tính.",
+    "culture": "Là biểu tượng của lòng biết ơn và sự chân thành; ở Nhật Bản, Cẩm Tú Cầu gắn liền với mùa mưa và những khu vườn đầu hè.",
+    "cultureImage": "src/assets/images/home/why-dangerous-hydrangea.webp",
+    "otherNames": "Hydrangea, Hortensia."
+  },
+  {
+    "id": "wisteria",
+    "name": "Hoa Tử Đằng",
+    "latinName": "Wisteria",
+    "tagline": "Thác hoa tím rủ xuống như mưa, lãng mạn nhưng hạt và quả lại chứa độc...",
+    "heroImage": "src/assets/images/species/wisteria-card.webp",
+    "introImage": "src/assets/images/species/wisteria-card.webp",
+    "classification": "Thuộc chi Wisteria, họ Đậu (Fabaceae), có nguồn gốc ở Đông Á.",
+    "biology": "Cây dây leo thân gỗ, hoa mọc thành chùm dài rủ xuống vào mùa xuân; quả là quả đậu dài chứa hạt cứng.",
+    "toxicityBrief": "Hạt và quả chứa lectin (wisterin), nguy hiểm nếu ăn phải, đặc biệt với trẻ em hay nhặt hạt khô. Chi tiết độc tính xem ở tab Độc tính.",
+    "culture": "Ở Nhật Bản, Tử Đằng tượng trưng cho tình yêu bền lâu và sự trường thọ, nổi tiếng với những đường hầm hoa tím vào mùa xuân.",
+    "cultureImage": "src/assets/images/species/wisteria-card.webp",
+    "otherNames": "Fuji (tiếng Nhật), Wisteria."
+  }
+]
