@@ -10,7 +10,7 @@ fetch("src/data/species.json")
         <div class="species-card-body">
           <h3>${item.name}</h3>
           <p class="latin-name">${item.latinName}</p>
-          <a class="species-card-link" href="src/pages/species-detail.html?species=${item.id}">Tìm hiểu thêm <span aria-hidden="true">→</span></a>
+          <a class="species-card-link" href="src/pages/${item.id}.html">Tìm hiểu thêm <span aria-hidden="true">→</span></a>
         </div>
       </article>`).join("");
   });

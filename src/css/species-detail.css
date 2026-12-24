@@ -105,3 +105,15 @@
 .detail-hero-media img, .culture-media img { position: absolute; inset: 0; }
 .detail-hero { min-height: 500px; }
 .detail-hero-media { min-height: 500px; }
+
+/* Hồ sơ độc tính đầy đủ và biểu tượng văn hóa nằm ngay trong trang loài. */
+.toxicity-level { font-size: 20px !important; }
+.toxicity-meter { height: 10px; max-width: 620px; margin: 14px 0 20px; border-radius: 999px; background: rgba(246,238,220,.22); overflow: hidden; }
+.toxicity-meter span { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #c9a86a, #a83a22); }
+.toxicity-profile { display: grid; gap: 12px; max-width: 620px; margin: 0; }
+.toxicity-profile div { display: grid; grid-template-columns: 150px 1fr; gap: 14px; }
+.toxicity-profile dt { font-weight: 700; color: var(--gold-300); }
+.toxicity-profile dd { margin: 0; line-height: 1.55; color: #f1ead8; }
+.toxicity-note { margin-top: 18px !important; font-size: 14.5px !important; color: rgba(246,238,220,.72) !important; }
+.culture-symbol { margin-bottom: 14px !important; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-300) !important; font-size: 13px !important; font-weight: 700; }
+@media (max-width: 560px) { .toxicity-profile div { grid-template-columns: 1fr; gap: 2px; } }

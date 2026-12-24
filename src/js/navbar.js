@@ -27,7 +27,7 @@ async function loadSpeciesDropdown() {
   if (!dropdown) return;
   const species = await (await fetch(rootPath + "src/data/species.json")).json();
   dropdown.innerHTML = species.map((item) => `
-    <a href="${rootPath}src/pages/species-detail.html?species=${item.id}" role="menuitem">
+    <a href="${rootPath}src/pages/${item.id}.html" role="menuitem">
       <img src="${rootPath}${item.image}" alt="">
       <span>${item.name}</span>
     </a>`).join("");

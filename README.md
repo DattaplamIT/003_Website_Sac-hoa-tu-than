@@ -38,57 +38,26 @@ Cấu trúc hiện tại:
     ├── components/
     │   ├── header.html
     │   └── footer.html
-    ├── assets/
-    │   ├── fonts/
-    │   │   ├── noto-sans-regular.woff2
-    │   │   ├── noto-sans-semibold.woff2
-    │   │   ├── noto-serif-display-semibold.woff2
-    │   │   ├── noto-serif-italic.woff2
-    │   │   ├── noto-serif-regular.woff2
-    │   │   └── noto-serif-semibold.woff2
-    │   └── images/
-    │       ├── image-sources.md
-    │       ├── species-detail/
-│       │   ├── anatomical-heart.webp
-│       │   └── lily-of-the-valley-botanical.webp
-│       ├── home/
-    │       │   ├── botanical-branch-cream.webp
-    │       │   ├── botanical-branch-left.webp
-    │       │   ├── hero-lily-of-the-valley.webp
-    │       │   └── why-dangerous-hydrangea.webp
-    │       └── species/
-    │           ├── angel-trumpet-card.webp
-    │           ├── hydrangea-card.webp
-    │           ├── lily-of-the-valley-card.webp
-    │           └── wisteria-card.webp
-    ├── components/
-    │   ├── header.html
-    │   └── footer.html
     ├── css/
     │   ├── base.css
-    │   ├── culture.css
     │   ├── footer.css
     │   ├── home.css
     │   ├── medical-care.css
     │   ├── navbar.css
     │   ├── species-card.css
     │   ├── species-detail.css
-    │   ├── tokens.css
-    │   └── toxicity.css
+    │   └── tokens.css
     ├── data/
-    │   ├── species.json
-    │   ├── species-detail.json
-    │   └── toxicity.json
+    │   └── species.json
     ├── js/
     │   ├── home.js
-    │   ├── navbar.js
-    │   ├── species-detail.js
-    │   └── toxicity.js
+    │   └── navbar.js
     └── pages/
-        ├── culture.html
+        ├── angel-trumpet.html
+        ├── hydrangea.html
+        ├── lily-of-the-valley.html
         ├── medical-care.html
-        ├── species-detail.html
-        └── toxicity.html
+        └── wisteria.html
 ```
 
 Ý nghĩa từng phần:
@@ -139,6 +108,7 @@ Mỗi tiêu đề dưới đây tương ứng với một mục chi tiết trong
 - 2026-12-23 — Header/navbar và footer dùng chung một chỗ
 - 2026-12-23 — Sửa header/footer không hiện do bộ nhớ đệm trình duyệt
 - 2026-12-23 — Tạo trang Văn hóa
+- 2026-12-24 — Tách mỗi loài một file HTML, bỏ tab Độc tính và Văn hóa
 
 Quy tắc cập nhật: mỗi lần tạo mới hoặc sửa chữa dự án đều phải cập nhật cả `README.md` và `project-log.md` ngay trong lần tạo/sửa đó, không để dồn sang lần sau. Trong `README.md` thêm tiêu đề của lần tạo/sửa vào mục 3 và cập nhật các mục bị ảnh hưởng; trong `project-log.md` ghi chi tiết đã làm gì, file/thư mục nào thay đổi và kết quả kiểm tra.
 
@@ -228,3 +198,5 @@ Lưu ý:
 - Website không dùng source trên mạng hoặc CDN bên ngoài; hình ảnh, font, icon và thư viện đều phải nằm trong thư mục dự án theo quy tắc trong `context.md`.
 
 Header/navbar và footer là của chung trong `src/components/header.html` và `src/components/footer.html`: muốn sửa chỉ sửa một file, mọi trang tự nạp bản mới qua `src/js/navbar.js`. Các trang chỉ chứa chỗ gọi `<div data-include="header"></div>` và `<div data-include="footer"></div>`.
+
+Mỗi loài hoa có một file HTML riêng trong `src/pages/` (`lily-of-the-valley.html`, `angel-trumpet.html`, `hydrangea.html`, `wisteria.html`) chứa giới thiệu, hồ sơ độc tính đầy đủ và văn hóa/biểu tượng của riêng loài đó. Website không còn tab Độc tính và Văn hóa riêng; navbar chỉ gồm Trang chủ, Các loài hoa, Xử lý y tế và Tìm kiếm.
